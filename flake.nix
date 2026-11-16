@@ -62,6 +62,9 @@
                     sympy
                     # Testing.
                     pytest
+
+                    # raw text converter for easy editing with any text editor
+                    jupytext
                 ]))
             ];
 

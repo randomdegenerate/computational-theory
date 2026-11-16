@@ -401,3 +401,8 @@ zsdoc/data
 !/tests/_output/.gitkeep
 
 # End of https://www.toptal.com/developers/gitignore/api/python,windows,macos,linux,jupyternotebooks,visualstudiocode,vim,c,rust,zsh
+
+
+# my own stuff
+# dont save raw text convertable file to repo
+problems.py
