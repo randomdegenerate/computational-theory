@@ -33,3 +33,5 @@ scikit-learn
 sympy
 # Testing.
 pytest
+# plain text (.md/.py) => .ipynb converter
+jupytext

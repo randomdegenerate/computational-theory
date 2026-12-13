@@ -29,7 +29,7 @@
             [
                 # define python3 package and the modules within the package
                 # aligning versioning and ensuring no messy work with versioning
-                (pkgs.python3.withPackages(pythonPackages: with pythonPackages; [
+                (pkgs.python314.withPackages(pythonPackages: with pythonPackages; [
                     # Interactive Python shell.
                     ipython
                     # Jupyter notebook/lab support.
@@ -63,7 +63,7 @@
                     # Testing.
                     pytest
 
-                    # raw text converter for easy editing with any text editor
+                    #text converter(.py/.md) => (.ipynb) for easy editing with any text editor
                     jupytext
                 ]))
             ];
